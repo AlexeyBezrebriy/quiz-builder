@@ -1,0 +1,109 @@
+.card {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  padding: 1.5rem;
+}
+
+.cardTitle {
+  color: #4f46e5;
+  font-size: 1.5rem;
+  line-height: 2rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.detailHeader {
+  margin-top: 1rem;
+  margin-bottom: 2rem;
+}
+
+.detailTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #1f2937;
+}
+
+.detailDescription {
+  color: #6b7280;
+  line-height: 1.6;
+  font-size: 1.125rem;
+}
+
+.detailQuestionBox {
+  background-color: #f9fafb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+.detailQuestionHeader {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 0.75rem;
+}
+
+.detailQuestionText {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  color: #1f2937;
+  line-height: 1.5;
+}
+
+.detailOptions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detailOptionItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  background-color: #fff;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.detailOptionItemCorrect {
+  background-color: #d1fae5;
+  border-color: #10b981;
+}
+
+.optionBadge {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #e5e7eb;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.optionBadgeCorrect {
+  background-color: #10b981;
+  color: white;
+}
+
+.answerBox {
+  padding: 1rem;
+  background-color: #d1fae5;
+  border-radius: 6px;
+  color: #10b981;
+  border: 1px solid #93c5fd;
+}
+
+.answerBoxLabel {
+  font-weight: 500;
+  margin-right: 0.5rem;
+}
+
+.answerBoxValue {
+  font-weight: 600;
+}

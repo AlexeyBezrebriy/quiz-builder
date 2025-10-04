@@ -1,0 +1,67 @@
+.questionBox {
+  padding: 1.5rem;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #f9fafb;
+}
+
+.questionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.questionLabel {
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: capitalize;
+}
+
+.removeButton {
+  padding: 0.25rem;
+  background-color: transparent;
+  border: none;
+  color: #ef4444;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.removeButton:hover {
+  color: #dc2626;
+}
+
+.subheading {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #1f2937;
+}
+
+.questionsList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.trueFalseContainer {
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.trueFalseLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.optionRow {
+  margin-top: 10px;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}

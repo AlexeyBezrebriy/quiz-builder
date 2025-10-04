@@ -1,0 +1,31 @@
+.container {
+  min-height: 100vh;
+  background-image: linear-gradient(to bottom right, #eff6ff, #e0e7ff);
+  padding: 1.5rem;
+}
+
+.mainContent {
+  max-width: 72rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.header {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.headerTitle {
+  font-size: 1.875rem;
+  line-height: 2.25rem;
+  font-weight: 700;
+  color: #4f46e5;
+  margin-bottom: 0.5rem;
+}
+
+.headerDescription {
+  color: #4b5563;
+}

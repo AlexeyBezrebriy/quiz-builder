@@ -1,0 +1,77 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: none;
+  color: white;
+  background-color: #4f46e5;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-weight: 600;
+}
+
+.buttonPrimary {
+  background-color: #4f46e5;
+}
+
+.buttonPrimary:hover {
+  background-color: #4338ca;
+}
+
+.buttonGreen {
+  background-color: #16a34a;
+}
+
+.buttonGreen:hover {
+  background-color: #15803d;
+}
+
+.buttonBlue {
+  background-color: #2563eb;
+}
+
+.buttonBlue:hover {
+  background-color: #1d4ed8;
+}
+
+.buttonPurple {
+  background-color: #9333ea;
+}
+
+.buttonPurple:hover {
+  background-color: #7e22ce;
+}
+
+.buttonDanger {
+  background-color: #ef4444;
+}
+
+.buttonDanger:hover {
+  background-color: #dc2626;
+}
+
+.buttonDisabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.buttonSmall {
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+}
+
+.buttonFullWidth {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
